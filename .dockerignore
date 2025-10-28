@@ -1,0 +1,32 @@
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environnement
+venv/
+env/
+ENV/
+
+# Archives
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+
